@@ -1,4 +1,4 @@
-package oop.Abstract;
+
 abstract class Animal{
     public abstract void sound();
 }

@@ -1,4 +1,4 @@
-package oop.Abstract;
+
 interface Bicycle{
     void applyBreak(int decreament);
     void Speedup(int increament);

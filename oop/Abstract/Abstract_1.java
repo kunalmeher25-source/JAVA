@@ -1,4 +1,4 @@
-package oop.Abstract;
+
 abstract class Parent1{
     void Parent1(){
         System.out.println("I am abstract's constructor");
