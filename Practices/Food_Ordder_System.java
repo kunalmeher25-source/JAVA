@@ -1,4 +1,4 @@
-package oop;
+package Practices;
 abstract class FoodItem{
     private String FoodName;
     private int Quantity;
